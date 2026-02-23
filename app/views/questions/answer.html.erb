@@ -1,0 +1,19 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <h1 class="text-center mb-4">Stupid Coaching</h1>
+
+      <div class="chat-box">
+        <div class="message user-msg mb-3">
+          <p class="mb-0"><strong>You</strong></p>
+          <p class="text-muted"><%= @question %></p>
+        </div>
+
+        <div class="message coach-msg border-start border-4 border-primary ps-3 mb-4">
+          <p class="mb-0"><strong>Coach</strong></p>
+          <p><em><%= @answer %></em></p>
+        </div>
+      </div>
+<p> you: <%= @question %></p>
+<p> your coach: <%= @answer %></p>
+<%= link_to "ask a new question", ask_path %>
